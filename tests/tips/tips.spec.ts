@@ -16,4 +16,14 @@ test.describe.only("Tips and tricks Section", () => {
         // use intentionally broken link to use --retries=3 to check
         await page.goto('https://www.example.com')
     })
+
+    const people = ["Mike", "Judy", "Peter", "Elon", "Alice"]
+    for(const name of people) {
+        test(`Running test for ${name}`, async({ page }) => {
+            await page.goto("https://en.wikipedia.org/wiki/Main_Page")
+            await page.type("#searchInput", `${name}`)
+            await page.keyboard.press("Enter")
+            await page.waitForTimeout(3000)
+        })
+    }
 })
