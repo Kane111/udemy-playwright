@@ -17,7 +17,7 @@
     "tests:visual:webkit:update": "playwright test --config=visual.config.ts --project=Webkit --reporter=list --update-snapshots",
     "tests:api": "playwright test --config=api.config.ts --project=Chromium --reporter=list",
     "jenkins": "java -jar jenkins.war --httpPort=8080",
-    "tests:tips": "playwright test --config=playwright.config.ts --project=Chromium --reporter=list"
+    "tests:tips": "playwright test --config=playwright.config.ts --project=Chromium --reporter=list --headed"
 
   },
   "author": "Kane",
